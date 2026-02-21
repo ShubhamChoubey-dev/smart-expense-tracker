@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- LOGIN SECTION -->
+<div id="authSection" class="auth-container">
+    <h2>Login</h2>
+    <input type="text" id="username" placeholder="Enter username">
+    <button onclick="login()">Login</button>
+</div>
+
+<!-- APP SECTION -->
+<div id="appSection" class="container" style="display:none;">
+    <div class="top-bar">
+        <button onclick="toggleTheme()">🌙 Toggle Theme</button>
+        <button onclick="logout()">Logout</button>
+    </div>
+
+    <h1>Smart Expense Tracker</h1>
+
+    <h2>Balance: ₹<span id="balance">0</span></h2>
+
+    <div class="summary">
+        <p class="income">Income: ₹<span id="income">0</span></p>
+        <p class="expense">Expense: ₹<span id="expense">0</span></p>
+    </div>
+
+    <input type="text" id="text" placeholder="Description">
+    <input type="number" id="amount" placeholder="Amount (+income / -expense)">
+    <button onclick="addTransaction()">Add</button>
+
+    <ul id="transactionList"></ul>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

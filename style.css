@@ -1,0 +1,64 @@
+body {
+    font-family: Arial;
+    background: #f4f6f9;
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+    transition: 0.3s;
+}
+
+.dark-mode {
+    background: #1e1e1e;
+    color: white;
+}
+
+.container, .auth-container {
+    background: white;
+    padding: 20px;
+    width: 400px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.dark-mode .container,
+.dark-mode .auth-container {
+    background: #2c2c2c;
+}
+
+input, button {
+    width: 100%;
+    padding: 8px;
+    margin: 5px 0;
+}
+
+button {
+    cursor: pointer;
+}
+
+.summary {
+    display: flex;
+    justify-content: space-between;
+}
+
+.income {
+    color: green;
+}
+
+.expense {
+    color: red;
+}
+
+li {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+    padding: 5px;
+    border-bottom: 1px solid #ccc;
+}
+
+.top-bar {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
